@@ -1,5 +1,7 @@
 # AI Tutor — RAG Chatbot with Automatic Image Retrieval
 
+**Demo Video:** [Watch Demo on Google Drive](https://drive.google.com/file/d/1_CUjXRgEcxXTlsEUnDqA0xRhk1h51fm-/view?usp=drivesdk)
+
 A local, zero-paid-API AI Tutor web app built with **Python, FastAPI, PyMuPDF, NumPy, and Ollama**. Upload a chapter PDF (tested on NCERT Class 9 Chapter 11 `Sound.pdf`, 14 pages), ask questions, and receive **grounded explanations strictly from the chapter** along with **at most one relevant diagram inline**.
 
 ---

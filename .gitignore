@@ -3,4 +3,6 @@ data/*/
 .env
 __pycache__/
 .DS_Store
+*.mov
+*.mp4
 
